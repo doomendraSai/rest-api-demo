@@ -9,6 +9,7 @@ app.use(express.json());
 // Sample in-memory store (replace with PostgreSQL, MongoDB, SQLite, etc.)
 let notes = [
   { id: 1, title: "First note", content: "Express 5 REST API" },
+  { id: 2, title: "Second note", content: "Another note" }
 ];
 let nextId = 2;
 
